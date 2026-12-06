@@ -58,9 +58,9 @@ Xでは、ライブレポやアニメ実況、グッズ報告など色々つぶ�
 
 | 日付 | イベント | 会場 |
 | --- | --- | --- |
-| 2026/12/05 | YUNO's PARTY Lv.3 | duo MUSIC EXCHANGE |
 | 2026/12/12 | 長野クリスマスマーケットツリー点灯式 | 長野駅東口公園 |
 | 2026/12/13 | 夏さくプレゼンツ 春日さくら バースデーイベント2026 | 星陵会館 |
+| 2026/12/14 | 温泉むすめ トークイベント in 別所 | 別所温泉 あいそめの湯 |
 | 2027/1/8 | ブシロード新春大発表会2027 | Kanadevia Hall |
 | 2027/1/9 | Morfonica LIVE「eleganza」 | Kanadevia Hall |
 | 2027/1/11 | millsage×一家Dumb Rock! SPECIAL LIVE | Kanadevia Hall |
