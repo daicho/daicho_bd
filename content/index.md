@@ -60,12 +60,22 @@ Xでは、ライブレポやアニメ実況、グッズ報告など色々つぶ�
 | --- | --- | --- |
 | 2026/12/12 | 長野クリスマスマーケットツリー点灯式 | 長野駅東口公園 |
 | 2026/12/13 | 朗読劇『綴結』 | 六行会ホール |
-| 2026/12/13 | 夏さくプレゼンツ 春日さくら バースデーイベント2026 | 星陵会館 |
+| 2026/12/13 | 夏さくプレゼンツ 春日さくら バースデーイベント2026 | ベルサール御成門タワー |
 | 2026/12/14 | 温泉むすめ トークイベント in 別所 | 別所温泉 あいそめの湯 |
 | 2027/1/8 | ブシロード新春大発表会2027 | Kanadevia Hall |
 | 2027/1/9 | Morfonica LIVE「eleganza」 | Kanadevia Hall |
+| 2027/1/10 | セカンドショット NEW YEAR PARTY2027 ～トークとゲームとカラオケと～ | 科学技術館サイエンスホール |
+| 2027/1/10 | 青木陽菜 LIVE 2027「LAUNCH CHORD」 | Kanadevia Hall |
 | 2027/1/11 | millsage×一家Dumb Rock! SPECIAL LIVE | Kanadevia Hall |
 | 2027/3/25 | 夢限大みゅーたいぷ LIVE TOUR 2027「YMMTric COUNTER POINT」東京公演 | Zepp DiverCity (TOKYO) |
+| 2027/1/30 | Roselia 10th Anniversary LIVE TOUR「Rosen-Dekade: Zueignung」東京公演 | TOYOTA ARENA TOKYO |
+| 2027/2/6 | mika's Lesson vol.10「choco't rhythm」 | #chord_ |
+| 2027/2/6 | AniRAVE 〜2TIME ZONE!!!!!〜 DAY1 | 神田スクエアホール |
+| 2027/2/6 | AniRAVE 〜CHAOS!!!!!〜 | 秋葉原ANTHEM AKIBA |
+| 2027/2/7 | Canna Lily 3rd ONE-MAN LIVE「迂回する旋律」 | EX THEATER ROPPONGI |
+| 2027/3/20 | トゲナシトゲアリ ONE-MAN LIVE “凛音の耀” | Kアリーナ横浜 |
+| 2027/3/26 | 夢限大みゅーたいぷ LIVE TOUR 2027「YMMTric COUNTER POINT」愛知公演 | Zepp Nagoya |
+| 2027/4/29〜30 | MyGO!!!!! 10th LIVE「僕たちのいまを越えて」 | Kアリーナ横浜 |
 | 2027/5/29〜30 | Ave Mujica 8th LIVE「Discrimen Fati」 | Kアリーナ横浜 |
 | 2027/6/12〜13 | ブシロード20周年記念ライブ | 横浜アリーナ |
 
